@@ -1,6 +1,6 @@
 # Table des matières
 
-* [Introduction](# Intro)
+* [Introduction](#Intro)
 * [Imprimer l'aperçu](#PtrAp)
 * [Depuis les champs :](#Depuis)  
     * [Angles](#Ang)  
@@ -11,9 +11,12 @@
 
 # <a name="Intro"></a>Introduction
 
-Cet article est une page d'aide pour le calcul de [grilles polaires en ligne](http://jo-pol.github.io/DiBL/polar-grids). Avec la version de l'extensions pour Inkscape, vous gagnez en fonctionnalités mais vous perdez les exemples.
+Cet article est une page d'aide pour le calcul de [grilles polaires en ligne]. Avec la version de l'extensions pour Inkscape, vous gagnez en fonctionnalités mais vous perdez les exemples.
+
+[grilles polaires en ligne]: https://d-bl.github.io/polar-grids/index_fr.html
 
 Code source : [script], [page], voyez également [Hands-on Scala.js](https://lihaoyi.github.io/hands-on-scala-js/#GettingStarted) (à propos de la langue du script)
+
 [script]: https://github.com/jo-pol/DiBL/tree/master/web/grids/src/main/scala/dibl
 [page]: https://github.com/jo-pol/DiBL/blob/gh-pages/polar-grids/
 
