@@ -8,19 +8,23 @@
   * [Pattern of dots](#pattern-of-dots)
 * [Vierge](#Vierge)
 
+This article is a help page for the [web-based polar grids].
+With the [InkScape plug-in] version you gain functionality but loose examples.
+
+[web-based polar grids]: http://d-bl.github.io/polar-grids
+[InkScape plug-in]: https://github.com/d-bl/inkscape-bobbinlace/wiki
+
 
 # Introduction
 
 The diameter of the concentric circles in common polar grids increases at a constant rate, as shown on the left. DiBL generates grids with a consistent shape of the stitches as shown on the right.
 
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/compared.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/compared.png)
-
-This article is a help page for the [web-based polar grids](http://d-bl.github.io/polar-grids).
-With the InkScape plug-in version you gain functionality but loose examples.
+![https://raw.githubusercontent.com/wiki/d-bl/polar-grids/images/compared.png](https://raw.githubusercontent.com/wiki/d-bl/polar-grids/images/compared.png)
 
 Source code: [script], [page], see also [Hands-on Scala.js](https://lihaoyi.github.io/hands-on-scala-js/#GettingStarted) (the script language)
-[script]: https://github.com/jo-pol/DiBL/tree/master/web/grids/src/main/scala/dibl
-[page]: https://github.com/jo-pol/DiBL/blob/gh-pages/polar-grids/
+
+[script]: https://github.com/d-bl/polar-grids/tree/master/src/main/scala/dibl
+[page]: https://github.com/d-bl/polar-grids/tree/master/docs
 
 
 # Print preview
@@ -46,8 +50,8 @@ The unit for the diameters is mm when printed at 100% or 90 [DPI]. The size on s
 
 A dotPattern may introduce repeat factors. The desired pattern of lace may also introduce repeat factors. The fan example illustrates a repeat factor of three with the red dots. The number of dots should be a multitude of the repeat factor(s) to prevent irregularities where the end of the grid or piece of lace meets the the start. The start of the grid is the horizontal axis on the right side. Keep an eye on that section (illustrated with the red arrows) to get the repeat factor right.
 
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/fan.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/fan.png)
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/irregular.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/irregular.png)
+![https://raw.githubusercontent.com/wiki/d-bl/polar-grids/images/fan.png](https://raw.githubusercontent.com/wiki/d-bl/polar-grids/images/fan.png)
+![https://raw.githubusercontent.com/wiki/d-bl/polar-grids/images/irregular.png](https://raw.githubusercontent.com/wiki/d-bl/polar-grids/images/irregular.png)
 
 
 ## Pattern of dots
